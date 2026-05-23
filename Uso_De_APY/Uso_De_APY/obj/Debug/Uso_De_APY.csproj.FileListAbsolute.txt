@@ -1,0 +1,13 @@
+C:\Users\Owner\Documents\Nueva carpeta\Uso_De_APY\Uso_De_APY\bin\Debug\Uso_De_APY.exe.config
+C:\Users\Owner\Documents\Nueva carpeta\Uso_De_APY\Uso_De_APY\bin\Debug\Uso_De_APY.exe
+C:\Users\Owner\Documents\Nueva carpeta\Uso_De_APY\Uso_De_APY\bin\Debug\Uso_De_APY.pdb
+C:\Users\Owner\Documents\Nueva carpeta\Uso_De_APY\Uso_De_APY\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Owner\Documents\Nueva carpeta\Uso_De_APY\Uso_De_APY\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Owner\Documents\Nueva carpeta\Uso_De_APY\Uso_De_APY\obj\Debug\Uso_De_APY.csproj.AssemblyReference.cache
+C:\Users\Owner\Documents\Nueva carpeta\Uso_De_APY\Uso_De_APY\obj\Debug\Uso_De_APY.Form1.resources
+C:\Users\Owner\Documents\Nueva carpeta\Uso_De_APY\Uso_De_APY\obj\Debug\Uso_De_APY.Properties.Resources.resources
+C:\Users\Owner\Documents\Nueva carpeta\Uso_De_APY\Uso_De_APY\obj\Debug\Uso_De_APY.csproj.GenerateResource.cache
+C:\Users\Owner\Documents\Nueva carpeta\Uso_De_APY\Uso_De_APY\obj\Debug\Uso_De_APY.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Documents\Nueva carpeta\Uso_De_APY\Uso_De_APY\obj\Debug\Uso_De_APY.csproj.Up2Date
+C:\Users\Owner\Documents\Nueva carpeta\Uso_De_APY\Uso_De_APY\obj\Debug\Uso_De_APY.exe
+C:\Users\Owner\Documents\Nueva carpeta\Uso_De_APY\Uso_De_APY\obj\Debug\Uso_De_APY.pdb
